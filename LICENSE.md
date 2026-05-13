@@ -1,4 +1,4 @@
-# 
+# new SQL Server Management Studio for PC | SQL Server Management Studio for Windows Addon | security-management + version-control-integration is the best SQL Server Management
 
 
 
